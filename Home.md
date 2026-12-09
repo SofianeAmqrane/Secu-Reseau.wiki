@@ -1,11 +1,8 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Wiki Sécurité — ⟨Amqrane, Sofiane⟩</h1>
+# Wiki Sécurité — Sofiane Amqrane
+
+Mes fiches de TP du cours de sécurité réseau.
 
 ## Travaux pratiques
-
-| TP | Sujet | Tactique MITRE | Statut |
-|----|-------|----------------|--------|
-| [[TP1 — OSINT](...)](TP1.md) | L'empreinte d'une entreprise : du renseignement au phishing | Reconnaissance (TA0043) | ✅ Terminé |
+- [TP1 — OSINT : l'empreinte d'une entreprise](TP1) 
 
 
