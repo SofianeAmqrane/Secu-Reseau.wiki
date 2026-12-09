@@ -3,6 +3,6 @@
 Mes fiches de TP du cours de sécurité réseau.
 
 ## Travaux pratiques
-- [TP1 — OSINT : l'empreinte d'une entreprise](TP1) 
+- [TP1 — OSINT](https://github.com/SofianeAmqrane/Secu-Reseau/wiki/TP1)
 
 
