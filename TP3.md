@@ -1,4 +1,4 @@
-# TP3 — Attaques réseau : ARP, DNS, TCP (Sofiane Amqrane HE202525)
+# TP3 Attaques réseau : ARP, DNS, TCP (Sofiane Amqrane HE202525)
  
 Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question fil rouge à chaque attaque : **sur quoi repose la confiance, et l'attaquant peut-il l'imiter ?**
  
