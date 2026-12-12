@@ -1,4 +1,4 @@
-# TP2 — Fiche de surface d'attaque ACME   (Sofiane Amqrane HE202525)
+# TP2 Fiche de surface d'attaque ACME   (Sofiane Amqrane HE202525)
  
 Reconnaissance active du réseau interne d'ACME (cibles Docker locales `172.21.0.0/24` et `172.22.0.0/24`, + Apache `127.0.0.1:8080`). Attaquant = la VM Kali. Les `.1` sont les passerelles de Kali, pas des serveurs ACME.
  
