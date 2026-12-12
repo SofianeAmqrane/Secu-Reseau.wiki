@@ -1,4 +1,4 @@
-# TP5 — Sécurité web : contrôle d'accès et authentification (Sofiane Amqrane HE202525)
+# TP5 Sécurité web : contrôle d'accès et authentification (Sofiane Amqrane HE202525)
  
 Audit d'OWASP Juice Shop (local, `http://127.0.0.1:3001`, mode CTF). Question fil rouge : *une fois connecté, qu'est-ce qui m'empêche de voir et de faire ce qui ne m'appartient pas ?* OWASP Top 10 2025 : surtout **A01 Broken Access Control** et **A07 Authentication Failures**.
  
