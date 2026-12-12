@@ -1,4 +1,4 @@
-# TP6 — Exploitation & post-exploitation : entrer, pivoter, monter root (Sofiane Amqrane HE202525)
+# TP6 Exploitation & post-exploitation : entrer, pivoter, monter root (Sofiane Amqrane HE202525)
  
 Labo à deux réseaux dans la VM : réseau **exposé** `172.23.0.0/24` (où se trouve mon conteneur d'attaque `tp6-attack` et le service **ActiveMQ** `172.23.0.10`) et réseau **interne** `172.24.0.0/24` (SSH, portail, base de données, service de flag), injoignable directement. Seul ActiveMQ est **dual-homed** → il sert de **pivot** une fois compromis. Question du jour : *jusqu'où un attaquant va-t-il avec le premier serveur compromis, et où l'arrêter ?*
  
