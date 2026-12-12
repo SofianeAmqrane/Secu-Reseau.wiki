@@ -1,4 +1,4 @@
-# TP4 — Sécurité web : quand une donnée devient une instruction (Sofiane Amqrane HE202525)
+# TP4 Sécurité web : quand une donnée devient une instruction (Sofiane Amqrane HE202525)
  
 Audit d'une instance locale d'**OWASP Juice Shop** (`http://127.0.0.1:3001`) avec Burp Suite. Fil rouge : *à quel moment une donnée envoyée devient-elle une instruction exécutée par le serveur (SQL) ou le navigateur (JS) ?* OWASP Top 10 2025 : **A05 Injection** (+ A04 pour le bonus).
  
