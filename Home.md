@@ -12,3 +12,7 @@ Mes fiches de TP du cours de sécurité réseau.
 - [TP4](https://github.com/SofianeAmqrane/Secu-Reseau/wiki/TP4)
 
 - [TP5](https://github.com/SofianeAmqrane/Secu-Reseau/wiki/TP5)
+
+- [TP6](https://github.com/SofianeAmqrane/Secu-Reseau/wiki/TP6)
+
+- [TP7](https://github.com/SofianeAmqrane/Secu-Reseau/wiki/TP7)
