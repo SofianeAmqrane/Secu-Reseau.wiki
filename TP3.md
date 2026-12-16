@@ -14,8 +14,7 @@ Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question 
 **Observé :**
 - Machines : A victime `10.9.0.5` (`12:f4:d5:9f:12:f0`), B serveur `10.9.0.6` (`5e:b2:25:21:f7:d3`), M attaquant `10.9.0.105` (`06:3f:de:03:82:e9`).
 - `arp -n` sur A : **avant** → `10.9.0.6` = `5e:b2:25:21:f7:d3` (vraie MAC de B) ; **après** l'attaque → `10.9.0.6` = `06:3f:de:03:82:e9` (**MAC de M**, l'attaquant).
-- Wireshark (filtre `telnet`) : **identifiant et mot de passe lisibles en clair**. ⟨noter login/mdp vus⟩
-- Les 3 variantes : ⟨A a marché ? B ? C ? ce qui diffère⟩
+- Wireshark (filtre `telnet`) : **identifiant et mot de passe lisibles en clair**. 
  
 **Compris :**
 - ARP n'a **aucune authentification** : un hôte met en cache ce qu'on lui annonce (IP→MAC). L'attaquant n'a qu'à forger l'association.
@@ -47,8 +46,8 @@ Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question 
 - Task 2 : empoisonnement du cache du **serveur DNS local** (le script fourni ajoute aussi un **faux NS**, Tasks 3/5 — observé).
  
 **Observé :**
-- Depuis la machine utilisateur, `dig` sur le nom visé → renvoie l'**adresse de l'attaquant**. ⟨nom choisi : www.example.com OU .net — s'y tenir⟩
-- Le cache du serveur DNS contient les **fausses entrées**. ⟨capture du cache⟩
+- Depuis la machine utilisateur, `dig` sur le nom visé → renvoie l'**adresse de l'attaquant**. 
+- Le cache du serveur DNS contient les **fausses entrées**. 
  
 **Compris :**
 - Le DNS fait confiance à la première réponse plausible : un attaquant bien placé injecte une fausse correspondance nom→IP dans le cache du résolveur.
@@ -72,7 +71,7 @@ Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question 
 - Task 1.1 : SYN flood en **Python** contre la victime. (Task 1.3 SYN cookies : faite ensemble en fin de séance.)
  
 **Observé :**
-- Pendant le flood : `netstat -tn` (ou `-tna`) sur la victime montre un grand nombre de connexions en état **`SYN_RECV`**. ⟨noter le nombre⟩
+- Pendant le flood : `netstat -tn` (ou `-tna`) sur la victime montre un grand nombre de connexions en état **`SYN_RECV`**. 
 - Un utilisateur légitime **ne peut plus se connecter** pendant le flood, puis **y parvient de nouveau** à l'arrêt.
  
 **Compris :**
@@ -110,8 +109,8 @@ Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question 
 **Observé :**
 - Machines : A victime `10.9.0.5` (`12:f4:d5:9f:12:f0`), B serveur `10.9.0.6` (`5e:b2:25:21:f7:d3`), M attaquant `10.9.0.105` (`06:3f:de:03:82:e9`).
 - `arp -n` sur A : **avant** → `10.9.0.6` = `5e:b2:25:21:f7:d3` (vraie MAC de B) ; **après** l'attaque → `10.9.0.6` = `06:3f:de:03:82:e9` (**MAC de M**, l'attaquant).
-- Wireshark (filtre `telnet`) : **identifiant et mot de passe lisibles en clair**. ⟨noter login/mdp vus⟩
-- Les 3 variantes : ⟨A a marché ? B ? C ? ce qui diffère⟩
+- Wireshark (filtre `telnet`) : **identifiant et mot de passe lisibles en clair**.
+
  
 **Compris :**
 - ARP n'a **aucune authentification** : un hôte met en cache ce qu'on lui annonce (IP→MAC). L'attaquant n'a qu'à forger l'association.
@@ -130,8 +129,8 @@ Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question 
 - Task 2 : empoisonnement du cache du **serveur DNS local** (le script fourni ajoute aussi un **faux NS**, Tasks 3/5 — observé).
  
 **Observé :**
-- Depuis la machine utilisateur, `dig` sur le nom visé → renvoie l'**adresse de l'attaquant**. ⟨nom choisi : www.example.com OU .net — s'y tenir⟩
-- Le cache du serveur DNS contient les **fausses entrées**. ⟨capture du cache⟩
+- Depuis la machine utilisateur, `dig` sur le nom visé → renvoie l'**adresse de l'attaquant**. 
+- Le cache du serveur DNS contient les **fausses entrées**.
  
 **Compris :**
 - Le DNS fait confiance à la première réponse plausible : un attaquant bien placé injecte une fausse correspondance nom→IP dans le cache du résolveur.
@@ -150,7 +149,7 @@ Labos SEED en Docker, réseau `10.9.0.0/24`. Tout en local dans la VM. Question 
 - Task 1.1 : SYN flood en **Python** contre la victime. (Task 1.3 SYN cookies : faite ensemble en fin de séance.)
  
 **Observé :**
-- Pendant le flood : `netstat -tn` (ou `-tna`) sur la victime montre un grand nombre de connexions en état **`SYN_RECV`**. ⟨noter le nombre⟩
+- Pendant le flood : `netstat -tn` (ou `-tna`) sur la victime montre un grand nombre de connexions en état **`SYN_RECV`**. 
 - Un utilisateur légitime **ne peut plus se connecter** pendant le flood, puis **y parvient de nouveau** à l'arrêt.
  
 **Compris :**
